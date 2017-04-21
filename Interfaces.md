@@ -22,14 +22,18 @@ Below common html element attributes
 ```typescript
 export type autocomplete = 'on' | 'off';
 ```
+
 ```typescript
 export type autofocus = 'autofocus' | '';
+```
 
 ```typescript
 export type disabled = 'disabled' | '';
+```
 
 ```typescript
 export type readonly = 'readonly' | '';
+```
 
 ```typescript
 export type required = 'required' | '';
