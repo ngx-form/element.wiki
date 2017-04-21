@@ -1,4 +1,3 @@
-### variables
 autocomplete: autocomplete;  
 destroy: DestroyInterface;  
 disabled: disabled;  
