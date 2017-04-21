@@ -1,13 +1,13 @@
-Additional typescript interfaces
+You can import them from `@ngx-form/core`
 
-
+**component** type:
 ```typescript
 import { Type } from '@angular/core';
 
 export type component = Type<{}>;
 ```
 
-This type holds information about what kind of html element we can provide, for now we have as you can see below:
+**element** type holds an information about what kind of html element we can provide, for now we have as you can see below but it depends also on `FormsElementModule` configuration:
 ```typescript
 export type element = 'checkbox' | 'input' | 'select';
 ```
@@ -18,7 +18,7 @@ export type input = 'date' | 'datetime' | 'datetime-local' | 'email' | 'month' |
   `'week';
 ```
 
-Below common html element attributes
+Below common html element attributes in typescript type:
 ```typescript
 export type autocomplete = 'on' | 'off';
 ```
